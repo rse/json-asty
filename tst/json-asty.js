@@ -35,7 +35,7 @@ describe("JSON-ASTy Library", () => {
         expect(JsonAsty.unparse).to.be.a("function")
     })
     it("base functionality", () => {
-        /* eslint quotes: off */
+        /* eslint @stylistic/quotes: off */
         const samples = [
             "true", "false", "null",
             "42", "42.7", "42.7e-10",

@@ -42,7 +42,7 @@ const cli = new CLIio({
     const my = require("../package.json")
 
     /*  command-line option parsing  */
-    const argv = yargs
+    const argv = yargs()
         .usage("Usage: $0 [-h] [-V] [-i input-file|-] [-o output-file|-] [-p object-path] [-t field-type] [-v field-value]")
         .help("h").alias("h", "help").default("h", false)
         .describe("h", "show usage help")

@@ -24,15 +24,14 @@
         "pegjs-otf":                                 "2.1.0",
         "pegjs-util":                                "2.1.0",
         "chalk":                                     "4.1.2",
-        "yargs":                                     "18.2.0",
-        "cli-io":                                    "0.9.15"
+        "yargs":                                     "18.2.1",
+        "cli-io":                                    "0.9.17"
     },
     "devDependencies": {
-        "grunt":                                     "1.6.2",
+        "grunt":                                     "1.6.3",
         "grunt-cli":                                 "1.5.0",
-        "grunt-contrib-clean":                       "2.0.1",
         "grunt-contrib-watch":                       "1.1.0",
-        "grunt-eslint":                              "24.3.0",
+        "grunt-eslint":                              "27.0.0",
         "grunt-browserify":                          "6.0.0",
         "grunt-mocha-test":                          "0.13.3",
         "browserify":                                "17.0.1",
@@ -41,24 +40,32 @@
         "uglifyify":                                 "5.0.2",
         "browserify-header":                         "1.1.0",
         "browserify-derequire":                      "1.2.0",
-        "eslint":                                    "8.57.0",
-        "eslint-config-standard":                    "17.1.0",
-        "eslint-plugin-promise":                     "6.6.0",
-        "eslint-plugin-import":                      "2.32.0",
-        "eslint-plugin-node":                        "11.1.0",
-        "@babel/core":                               "7.29.7",
-        "@babel/preset-env":                         "7.29.7",
-        "@babel/plugin-transform-runtime":           "7.29.7",
-        "mocha":                                     "11.7.6",
-        "chai":                                      "6.2.2"
+        "eslint":                                    "10.17.0",
+        "@eslint/js":                                "10.0.1",
+        "neostandard":                               "0.14.2",
+        "globals":                                   "17.15.1",
+        "@babel/core":                               "7.29.21",
+        "@babel/preset-env":                         "7.29.20",
+        "@babel/plugin-transform-runtime":           "7.29.20",
+        "mocha":                                     "12.0.3",
+        "chai":                                      "6.3.0"
     },
     "overrides": {
-        "escope":                                    "4.0.0"
+        "escope":                                    "4.0.0",
+        "glob":                                      "15.0.20",
+        "node-domexception":                         "npm:@profoundlogic/node-domexception@1.0.2",
+        "@peggyjs/from-mem":      { "semver": "7.8.6" },
+        "webdav":                 { "minimatch": "11.0.31" },
+        "mocha":                  { "minimatch": "11.0.31" },
+        "globule":                { "minimatch": "3.1.5" },
+        "body":                   { "raw-body": "3.0.2" },
+        "uglifyify":              { "terser": "4.8.2" }
     },
     "allowScripts": {
-        "es5-ext":                                   false
+        "es5-ext":                                   false,
+        "fsevents":                                  false
     },
-    "upd":                                           [ "!chalk", "!eslint", "!grunt-eslint" ],
+    "upd":                                           [ "!chalk", "!@babel/*" ],
     "scripts": {
         "prepublishOnly":  "grunt default",
         "build":           "grunt default"

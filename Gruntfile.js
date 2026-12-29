@@ -27,12 +27,11 @@ module.exports = function (grunt) {
     grunt.loadNpmTasks("grunt-eslint")
     grunt.loadNpmTasks("grunt-browserify")
     grunt.loadNpmTasks("grunt-mocha-test")
-    grunt.loadNpmTasks("grunt-contrib-clean")
     grunt.loadNpmTasks("grunt-contrib-watch")
     grunt.initConfig({
         eslint: {
             options: {
-                overrideConfigFile: "eslint.yaml"
+                overrideConfigFile: "eslint.mjs"
             },
             "json-asty": [ "src/**/*.js", "tst/**/*.js" ]
         },
@@ -128,6 +127,9 @@ module.exports = function (grunt) {
                 options: {}
             }
         }
+    })
+    grunt.registerMultiTask("clean", "Clean files and folders.", function () {
+        this.filesSrc.forEach((path) => grunt.file.delete(path))
     })
     grunt.registerTask("default", [ "eslint", "browserify", "test" ])
     grunt.registerTask("dev", [ "default", "watch" ])
