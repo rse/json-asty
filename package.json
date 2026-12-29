@@ -25,7 +25,7 @@
         "pegjs-util":                                "2.1.0",
         "chalk":                                     "4.1.2",
         "yargs":                                     "18.2.1",
-        "cli-io":                                    "0.9.17"
+        "cli-io":                                    "0.9.18"
     },
     "devDependencies": {
         "grunt":                                     "1.6.3",
